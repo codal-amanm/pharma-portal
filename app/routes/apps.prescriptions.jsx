@@ -109,7 +109,7 @@ export async function loader({ request }) {
     </style>
     <div class="rx-welcome container mx-auto">
       <div class="rx-card">
-        <h2>Welcome back, ${customer.firstName}!</h2>
+        <h2>Welcome back, ${customer.firstName && customer.firstName}!</h2>
         <p>Your prescription portal is ready.</p>
         <a href="/apps/prescriptions/dashboard" class="btn-primary">Go to Dashboard</a>
       </div>
