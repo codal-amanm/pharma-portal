@@ -1,0 +1,16 @@
+Handle,Title,Body (HTML),Vendor,Type,Tags,Published,Option1 Name,Option1 Value,Variant SKU,Variant Grams,Variant Inventory Qty,Variant Inventory Policy,Variant Price,Variant Compare At Price,Variant Barcode
+paracetamol-500mg,Paracetamol 500mg Tablet,Used for fever and mild to moderate pain relief.,HealthCare Pharma,Medicine,fever,pain,tablet,TRUE,Strength,500mg,PCM500,500,200,deny,45.00,55.00,890100000001
+ibuprofen-200mg,Ibuprofen 200mg Tablet,Anti-inflammatory medicine for pain and swelling.,HealthCare Pharma,Medicine,pain,anti-inflammatory,TRUE,Strength,200mg,IBU200,200,150,deny,75.00,90.00,890100000002
+cetirizine-10mg,Cetirizine 10mg Tablet,Relieves allergy symptoms like sneezing and itching.,HealthCare Pharma,Medicine,allergy,antihistamine,TRUE,Strength,10mg,CET10,100,180,deny,30.00,40.00,890100000003
+azithromycin-500mg,Azithromycin 500mg Tablet,Antibiotic used to treat bacterial infections.,HealthCare Pharma,Antibiotic,antibiotic,infection,TRUE,Strength,500mg,AZI500,500,90,deny,120.00,140.00,890100000004
+amoxicillin-500mg,Amoxicillin 500mg Capsule,Broad-spectrum antibiotic for bacterial infections.,HealthCare Pharma,Antibiotic,antibiotic,capsule,TRUE,Strength,500mg,AMX500,500,110,deny,95.00,115.00,890100000005
+pantoprazole-40mg,Pantoprazole 40mg Tablet,Reduces stomach acid and treats acidity.,HealthCare Pharma,Medicine,acidity,gas,TRUE,Strength,40mg,PANTO40,100,160,deny,85.00,100.00,890100000006
+omeprazole-20mg,Omeprazole 20mg Capsule,Treats acid reflux and heartburn.,HealthCare Pharma,Medicine,acid reflux,stomach,TRUE,Strength,20mg,OMP20,100,140,deny,70.00,85.00,890100000007
+metformin-500mg,Metformin 500mg Tablet,Controls blood sugar levels in type 2 diabetes.,HealthCare Pharma,Medicine,diabetes,blood sugar,TRUE,Strength,500mg,MTF500,500,130,deny,60.00,75.00,890100000008
+atorvastatin-10mg,Atorvastatin 10mg Tablet,Lowers cholesterol and improves heart health.,HealthCare Pharma,Medicine,cholesterol,heart,TRUE,Strength,10mg,ATV10,100,120,deny,90.00,110.00,890100000009
+losartan-50mg,Losartan 50mg Tablet,Used to treat high blood pressure.,HealthCare Pharma,Medicine,blood pressure,hypertension,TRUE,Strength,50mg,LOS50,100,100,deny,65.00,80.00,890100000010
+levocetirizine-5mg,Levocetirizine 5mg Tablet,Treats allergic rhinitis and hives.,HealthCare Pharma,Medicine,allergy,cold,TRUE,Strength,5mg,LCZ5,100,170,deny,35.00,45.00,890100000011
+dolo-650,Dolo 650 Tablet,Pain relief and fever reducer.,HealthCare Pharma,Medicine,fever,painkiller,TRUE,Strength,650mg,DOLO650,650,250,deny,50.00,60.00,890100000012
+vitamin-c-500mg,Vitamin C 500mg Tablet,Boosts immunity and antioxidant support.,HealthCare Pharma,Supplement,vitamin,immunity,TRUE,Strength,500mg,VITC500,100,300,deny,110.00,130.00,890100000013
+calcium-vitamin-d3,Calcium + Vitamin D3 Tablet,Supports bone strength and joint health.,HealthCare Pharma,Supplement,calcium,bones,TRUE,Pack,60 Tablets,CALD3,200,140,deny,180.00,220.00,890100000014
+zinc-sulfate,Zinc Sulfate Tablet,Supports immunity and metabolism.,HealthCare Pharma,Supplement,zinc,immunity,TRUE,Pack,30 Tablets,ZINC30,100,190,deny,95.00,115.00,890100000015

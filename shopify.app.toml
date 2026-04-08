@@ -1,0 +1,32 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "43b61b0890ff76ecdf30a02d26261222"
+name = "Pharma Portal"
+application_url = "https://marble-enhanced-public-joins.trycloudflare.com"
+embedded = false
+
+[build]
+automatically_update_urls_on_dev = true
+
+[webhooks]
+api_version = "2026-04"
+
+  [[webhooks.subscriptions]]
+  topics = [ "app/uninstalled" ]
+  uri = "/webhooks/app/uninstalled"
+
+  [[webhooks.subscriptions]]
+  topics = [ "app/scopes_update" ]
+  uri = "/webhooks/app/scopes_update"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "write_products,write_app_proxy,read_products,read_customers,write_customers,read_draft_orders,write_draft_orders,unauthenticated_read_product_listings"
+
+[auth]
+redirect_urls = [ "https://marble-enhanced-public-joins.trycloudflare.com/api/auth" ]
+
+[app_proxy]
+url = "/apps/prescriptions"
+prefix = "apps"
+subpath = "prescriptions"
